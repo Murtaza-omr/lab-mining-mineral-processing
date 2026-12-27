@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this lab, please cite it as below."
+title: "LAB 40 — Mining Engineering & Mineral Processing Lab"
+abstract: "Interactive bilingual university lab: orebody/cutoff grade/labelled simplified NPV-lite (not NI 43-101/JORC), Mohr-Coulomb and labelled simplified Hoek-Brown rock mechanics with RMR and empirical pillar FoS, educational Konya/Kuz-Ram/PPV drill & blast, Atkinson mine ventilation with methane dilution, haulage fleet matching and labelled fuel/CO2, Bond comminution with labelled simplified cyclone d50 scaling and circulating load, and flotation first-order kinetics with two-product recovery and strict CSV k fitting. Educational labelled simplified/empirical models with documented limits; not a resource/reserve statement, production design, safety assessment, or code compliance."
+authors:
+  - name: "Mortada"
+    alias: "Developer Mortada / المطور مرتضى"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://murtaza-omr.github.io/lab-mining-mineral-processing/"
+repository-code: "https://github.com/Murtaza-omr/lab-mining-mineral-processing"
+license: MIT
+keywords:
+  - mining engineering
+  - mineral processing
+  - cutoff grade NPV-lite
+  - rock mechanics Hoek-Brown RMR
+  - drill and blast Kuz-Ram
+  - mine ventilation Atkinson
+  - Bond comminution flotation
+  - MURTAZA ENGINEERING & TECHNOLOGY LABS
